@@ -1,2 +1,6 @@
-# Nina
-PROGRAMMER
+Tugas besar membuat absensi karyawan dengan kelompok
+ -QURROTA A'YUNINA
+ -ZAIDAN AHMAD AL HABSYI
+ -TRI ARISKA MAULIDA
+ -HAIBAH KHAIRUNISA
+ -VALERIE RAHMA ZAFIRA
